@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gonzalo Delvalle — Desarrollador Full Stack</title>
+<meta name="description" content="Portfolio de Gonzalo Delvalle: ecommerce con Next.js, sitios WordPress a medida y experiencias web de alto impacto.">
+<meta property="og:title" content="Gonzalo Delvalle — Desarrollador Full Stack">
+<meta property="og:description" content="Ecommerce, WordPress a medida y productos web con foco en resultados.">
+<meta name="theme-color" content="#07070c">
+<link rel="icon" href="assets/mark-teal.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><div class="grid"></div></div>
+<div class="glow" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <a href="#top" class="logo">gd<span>.</span>dev</a>
+  <nav>
+    <a href="#proyectos" data-i18n="nav.work">Proyectos</a>
+    <a href="#stack" data-i18n="nav.stack">Stack</a>
+    <a href="#proceso" data-i18n="nav.process">Proceso</a>
+    <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+  </nav>
+  <button class="lang" id="lang" aria-label="Cambiar idioma / Switch language">EN</button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <p class="eyebrow mono"><span class="dot"></span><span data-i18n="hero.status">Disponible para nuevos proyectos</span></p>
+  <h1><span data-i18n="hero.h1a">Diseño y construyo</span><br><span class="grad" id="typed">productos web</span><span class="caret">|</span></h1>
+  <p class="lead" data-i18n="hero.lead">Soy Gonzalo, desarrollador full stack. Llevo ideas a producción: tiendas con pagos reales, sitios a medida y paneles de administración, con foco en rendimiento y en que el negocio venda.</p>
+  <div class="cta">
+    <a class="btn primary" href="#proyectos" data-i18n="hero.cta1">Ver proyectos</a>
+    <a class="btn ghost" href="#contacto" data-i18n="hero.cta2">Hablemos</a>
+  </div>
+  <div class="stats">
+    <div><b data-count="2">0</b><span data-i18n="stats.a">proyectos en producción</span></div>
+    <div><b data-count="10" data-suffix="+">0</b><span data-i18n="stats.b">tecnologías integradas</span></div>
+    <div><b data-count="100" data-suffix="%">0</b><span data-i18n="stats.c">a medida, sin plantillas</span></div>
+  </div>
+  <a href="#proyectos" class="scroll mono" aria-hidden="true">scroll ↓</a>
+</section>
+
+<section id="proyectos" class="sec">
+  <p class="kicker mono">01 — <span data-i18n="work.k">Proyectos</span></p>
+  <h2 data-i18n="work.h">Casos de estudio</h2>
+
+  <article class="case reveal" id="ol">
+    <div class="case-media tilt">
+      <div class="browser">
+        <div class="bar"><i></i><i></i><i></i><span>olindumenti.com.ar</span></div>
+        <div class="mock shots"><img class="s-main" src="assets/ol-home.jpg" alt="Home de OL Indumenti" loading="lazy"><img class="s-cat" src="assets/ol-catalogo.jpg" alt="Catálogo" loading="lazy"></div>
+      </div>
+      <img class="phone" src="assets/ol-mobile.jpg" alt="OL Indumenti en móvil" loading="lazy">
+      <div class="float f1 mono">Mercado Pago ✓</div>
+      <div class="float f2 mono">/admin</div>
+    </div>
+    <div class="case-body">
+      <p class="tag mono">Ecommerce · Next.js</p>
+      <h3>OL. Indumenti</h3>
+      <p data-i18n="ol.p">Tienda online de indumentaria femenina construida desde cero: catálogo con variantes de talle y color, checkout con Mercado Pago y transferencia, envíos configurables, cuentas de clientas y panel de administración completo.</p>
+      <ul class="feat">
+        <li data-i18n="ol.f1">Checkout con Mercado Pago, webhooks firmados y vencimiento automático de órdenes impagas</li>
+        <li data-i18n="ol.f2">Auth con verificación de email, recuperación y límite de intentos</li>
+        <li data-i18n="ol.f3">Panel admin con subida directa de imágenes a Cloudinary</li>
+        <li data-i18n="ol.f4">Tests unitarios (Vitest) y end-to-end (Playwright), monitoreo con Sentry</li>
+      </ul>
+      <div class="chips mono"><span>Next.js 16</span><span>React 19</span><span>TypeScript</span><span>Prisma</span><span>Postgres</span><span>Tailwind 4</span><span>Better Auth</span></div>
+      <div class="links">
+        <a class="btn primary sm" href="https://www.olindumenti.com.ar" target="_blank" rel="noopener" data-i18n="link.live">Ver sitio en vivo ↗</a>
+        <a class="btn ghost sm" href="https://github.com/GonzaloNDelvalle/olecommerce" target="_blank" rel="noopener" data-i18n="link.code">Ver código ↗</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="case rev reveal" id="avenor">
+    <div class="case-media tilt">
+      <div class="browser">
+        <div class="bar"><i></i><i></i><i></i><span>avenor propiedades</span></div>
+        <div class="mock mock-av">
+          <img src="assets/casa-moderna-cielo.jpg" alt="Avenor Propiedades — propiedad destacada" loading="lazy">
+          <div class="av-ov"><img src="assets/mark-teal.png" alt=""><b>Avenor</b><span>Comprá · Vendé · Alquilá</span></div>
+        </div>
+      </div>
+      <div class="float f1 mono">Tasación online</div>
+      <div class="float f2 mono">WordPress</div>
+    </div>
+    <div class="case-body">
+      <p class="tag mono">Inmobiliaria · WordPress a medida</p>
+      <h3>Avenor Propiedades</h3>
+      <p data-i18n="av.p">Sitio de una inmobiliaria de CABA y AMBA con tema de WordPress propio, desarrollado sin constructores visuales: propiedades en venta y alquiler, tasación online en 2 minutos, reserva de visitas y blog con contenido SEO.</p>
+      <ul class="feat">
+        <li data-i18n="av.f1">Tema WordPress custom con páginas y bloques propios</li>
+        <li data-i18n="av.f2">Flujos de conversión: tasación online y reserva de visitas</li>
+        <li data-i18n="av.f3">Blog con artículos orientados a SEO local</li>
+        <li data-i18n="av.f4">Identidad visual propia y rendimiento optimizado</li>
+      </ul>
+      <div class="chips mono"><span>WordPress</span><span>PHP</span><span>JavaScript</span><span>CSS</span><span>SEO</span></div>
+      <div class="links">
+        <a class="btn primary sm" data-live="avenor" href="#contacto" data-i18n="link.soon">Demo bajo pedido</a>
+      </div>
+    </div>
+  </article>
+
+  <p class="more mono reveal" data-i18n="work.more">// próximos casos de estudio en camino…</p>
+</section>
+
+<section id="stack" class="sec">
+  <p class="kicker mono">02 — Stack</p>
+  <h2 data-i18n="stack.h">Herramientas con las que trabajo</h2>
+  <div class="marquee"><div class="track">
+    <span>Next.js</span><span>React</span><span>TypeScript</span><span>Node.js</span><span>Prisma</span><span>PostgreSQL</span><span>Tailwind CSS</span><span>WordPress</span><span>PHP</span><span>Mercado Pago</span><span>Cloudinary</span><span>Playwright</span><span>Vercel</span><span>Sentry</span>
+    <span>Next.js</span><span>React</span><span>TypeScript</span><span>Node.js</span><span>Prisma</span><span>PostgreSQL</span><span>Tailwind CSS</span><span>WordPress</span><span>PHP</span><span>Mercado Pago</span><span>Cloudinary</span><span>Playwright</span><span>Vercel</span><span>Sentry</span>
+  </div></div>
+  <div class="cards">
+    <div class="card reveal"><h4>Frontend</h4><p class="mono">React · Next.js · TypeScript · Tailwind · Motion</p></div>
+    <div class="card reveal"><h4>Backend</h4><p class="mono">Node · Prisma · Postgres · APIs · Webhooks</p></div>
+    <div class="card reveal"><h4>CMS</h4><p class="mono">WordPress · PHP · Temas a medida</p></div>
+    <div class="card reveal"><h4>Calidad & Ops</h4><p class="mono">Vitest · Playwright · Sentry · Vercel</p></div>
+  </div>
+</section>
+
+<section id="proceso" class="sec">
+  <p class="kicker mono">03 — <span data-i18n="proc.k">Proceso</span></p>
+  <h2 data-i18n="proc.h">Cómo trabajo</h2>
+  <div class="steps">
+    <div class="step reveal"><b class="mono">01</b><h4 data-i18n="s1.h">Entender</h4><p data-i18n="s1.p">Objetivos de negocio, usuarios y restricciones antes de escribir código.</p></div>
+    <div class="step reveal"><b class="mono">02</b><h4 data-i18n="s2.h">Diseñar</h4><p data-i18n="s2.p">Identidad, estructura y flujos pensados para convertir.</p></div>
+    <div class="step reveal"><b class="mono">03</b><h4 data-i18n="s3.h">Construir</h4><p data-i18n="s3.p">Código limpio, tipado y testeado, con pagos y datos reales.</p></div>
+    <div class="step reveal"><b class="mono">04</b><h4 data-i18n="s4.h">Lanzar y medir</h4><p data-i18n="s4.p">Deploy, monitoreo y mejoras continuas con métricas.</p></div>
+  </div>
+</section>
+
+<section id="contacto" class="sec contact">
+  <p class="kicker mono">04 — <span data-i18n="ct.k">Contacto</span></p>
+  <h2 data-i18n="ct.h">¿Tenés un proyecto en mente?</h2>
+  <p class="lead" data-i18n="ct.p">Cuéntame qué necesitás y lo transformamos en algo que funcione y se vea increíble.</p>
+  <div class="cta center">
+    <a class="btn primary big" href="mailto:gonzalodelvalle1999@gmail.com">gonzalodelvalle1999@gmail.com</a>
+  </div>
+  <div class="social mono">
+    <a href="https://github.com/GonzaloNDelvalle" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/gonzalodelvalle/" id="li" target="_blank" rel="noopener">LinkedIn ↗</a>
+  </div>
+</section>
+</main>
+
+<footer class="foot mono">© <span id="y"></span> Gonzalo Delvalle — <span data-i18n="foot">Hecho a mano con HTML, CSS y JS</span></footer>
+<script src="main.js"></script>
+</body>
+</html>
