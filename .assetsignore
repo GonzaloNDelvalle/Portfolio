@@ -1,0 +1,10 @@
+.git
+.gitignore
+.assetsignore
+.claude
+.wrangler
+node_modules
+wrangler.jsonc
+DESIGN.md
+LINKEDIN_Y_IDEAS.md
+*.md
